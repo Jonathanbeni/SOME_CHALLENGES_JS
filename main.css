@@ -1,0 +1,17 @@
+body {
+    background-color: bisque;
+}
+body h1{
+    font-size: 210 px;
+    font-family: helvetica;
+  text-align: center;
+  margin-top: 5rem;
+}
+body h1 span{
+    color: brown;
+}
+body p{
+    text-align: center;
+    /* padding: 200px; */
+    font-size: 2rem;
+}
